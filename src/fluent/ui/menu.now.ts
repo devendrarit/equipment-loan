@@ -17,7 +17,7 @@ Record({
         title: 'All Loans',
         application: equipmentLoanMenu,
         link_type: 'LIST',
-        name: 'x_idfcf_eqloan_loan',
+        name: 'x_1234_eqloan_loan',
         hint: 'View all loans',
         active: true,
         order: 100,

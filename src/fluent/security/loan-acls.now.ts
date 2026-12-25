@@ -6,7 +6,7 @@ import { loanAdmin, loanUser } from './roles.now'
 Acl({
     $id: Now.ID['loan-create'],
     type: 'record',
-    table: 'x_idfcf_eqloan_loan',
+    table: 'x_1234_eqloan_loan',
     operation: 'create',
     decisionType: 'allow',
     roles: [loanUser],
@@ -17,7 +17,7 @@ Acl({
 Acl({
     $id: Now.ID['loan-read-own'],
     type: 'record',
-    table: 'x_idfcf_eqloan_loan',
+    table: 'x_1234_eqloan_loan',
     operation: 'read',
     decisionType: 'allow',
     roles: [loanUser],
@@ -30,7 +30,7 @@ Acl({
 Acl({
     $id: Now.ID['loan-read-all'],
     type: 'record',
-    table: 'x_idfcf_eqloan_loan',
+    table: 'x_1234_eqloan_loan',
     operation: 'read',
     decisionType: 'allow',
     roles: [loanAdmin],
@@ -41,7 +41,7 @@ Acl({
 Acl({
     $id: Now.ID['loan-write'],
     type: 'record',
-    table: 'x_idfcf_eqloan_loan',
+    table: 'x_1234_eqloan_loan',
     operation: 'write',
     decisionType: 'allow',
     roles: [loanAdmin],
@@ -52,7 +52,7 @@ Acl({
 Acl({
     $id: Now.ID['loan-delete'],
     type: 'record',
-    table: 'x_idfcf_eqloan_loan',
+    table: 'x_1234_eqloan_loan',
     operation: 'delete',
     decisionType: 'allow',
     roles: [loanAdmin],
