@@ -1,8 +1,8 @@
 import '@servicenow/sdk/global'
 import { ChoiceColumn, DateColumn, ReferenceColumn, StringColumn, Table } from '@servicenow/sdk/core'
 
-export const x_1234_eqloan_loan = Table({
-    name: 'x_1234_eqloan_loan',
+export const x_idfcf_eqloan_loan = Table({
+    name: 'x_idfcf_eqloan_loan',
     label: 'Loan',
     display: 'item',
     schema: {

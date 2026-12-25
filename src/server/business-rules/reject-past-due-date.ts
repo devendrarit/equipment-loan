@@ -1,6 +1,6 @@
 import { gs, GlideDateTime, GlideRecord } from '@servicenow/glide'
 
-export function rejectPastDueDate(current: GlideRecord<'x_1234_eqloan_loan'>) {
+export function rejectPastDueDate(current: GlideRecord<'x_idfcf_eqloan_loan'>) {
     const dueDate = current.getValue('due_date')
     if (!dueDate) return // the mandatory setting on the field covers empty values
 

@@ -6,7 +6,7 @@ BusinessRule({
     $id: Now.ID['reject-past-due-date'],
     name: 'Reject past due date',
     description: 'Rejects a loan whose due date is in the past. Runs only when the due date changes, so overdue loans can still be returned.',
-    table: 'x_1234_eqloan_loan',
+    table: 'x_idfcf_eqloan_loan',
     when: 'before',
     action: ['insert', 'update'],
     filterCondition: 'due_dateVALCHANGES',

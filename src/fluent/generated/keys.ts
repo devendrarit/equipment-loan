@@ -58,7 +58,7 @@ declare global {
                             sys_ui_section: {
                                 id: 'd3250e55695c4c8784125ed927f185aa'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     caption: 'Loan'
                                     view: {
                                         id: 'Default view'
@@ -77,7 +77,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '0daf922ccefb4336964eba64ec29f34d'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'item'
                         }
                     },
@@ -88,7 +88,7 @@ declare global {
                             sys_ui_section: {
                                 id: 'd3250e55695c4c8784125ed927f185aa'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     caption: 'Loan'
                                     view: {
                                         id: 'Default view'
@@ -107,7 +107,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '123db493e13241ed99718a7316a8710f'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'borrower'
                             language: 'en'
                         }
@@ -119,7 +119,7 @@ declare global {
                             sys_ui_section: {
                                 id: 'd3250e55695c4c8784125ed927f185aa'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     caption: 'Loan'
                                     view: {
                                         id: 'Default view'
@@ -142,7 +142,7 @@ declare global {
                             sys_user_role: {
                                 id: 'a072c4892f8a401aaad33b24ecbe3670'
                                 key: {
-                                    name: 'x_1234_eqloan.loan_user'
+                                    name: 'x_idfcf_eqloan.loan_user'
                                 }
                             }
                         }
@@ -151,7 +151,7 @@ declare global {
                         table: 'sys_choice_set'
                         id: '29541f517f7d4f1c9a02125660432639'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'status'
                         }
                     },
@@ -159,7 +159,7 @@ declare global {
                         table: 'sys_choice'
                         id: '2dffa0901e184b9e904a750c89dcee62'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'status'
                             value: 'returned'
                             language: 'en'
@@ -173,13 +173,13 @@ declare global {
                             role: {
                                 id: 'c64f2b7a8e4f424e8f827bc6c43c2c30'
                                 key: {
-                                    name: 'x_1234_eqloan.loan_admin'
+                                    name: 'x_idfcf_eqloan.loan_admin'
                                 }
                             }
                             contains: {
                                 id: 'a072c4892f8a401aaad33b24ecbe3670'
                                 key: {
-                                    name: 'x_1234_eqloan.loan_user'
+                                    name: 'x_idfcf_eqloan.loan_user'
                                 }
                             }
                         }
@@ -188,7 +188,7 @@ declare global {
                         table: 'sys_ui_list'
                         id: '3ac2e3ef4aa3416683c530b023ce9f85'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             view: {
                                 id: 'Default view'
                                 key: {
@@ -208,7 +208,7 @@ declare global {
                             list_id: {
                                 id: '3ac2e3ef4aa3416683c530b023ce9f85'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     view: {
                                         id: 'Default view'
                                         key: {
@@ -228,7 +228,7 @@ declare global {
                         table: 'sys_choice'
                         id: '403cc4e54b634627bc69f26db975e91a'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'status'
                             value: 'on_loan'
                             language: 'en'
@@ -239,7 +239,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '4f7a3523c1264500a06cca7d361c663b'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'borrower'
                         }
                     },
@@ -250,7 +250,7 @@ declare global {
                             sys_ui_section: {
                                 id: 'd3250e55695c4c8784125ed927f185aa'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     caption: 'Loan'
                                     view: {
                                         id: 'Default view'
@@ -269,7 +269,7 @@ declare global {
                         table: 'sys_choice'
                         id: '60c107b41208407086f01433cdc12e16'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'status'
                             value: 'requested'
                             language: 'en'
@@ -280,7 +280,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '6c1339eebe6d4f949acb042f3079ca1f'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'due_date'
                         }
                     },
@@ -288,7 +288,7 @@ declare global {
                         table: 'ua_table_licensing_config'
                         id: '6de8bec8361b4ae994022b9a9a606c94'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                         }
                     },
                     {
@@ -299,7 +299,7 @@ declare global {
                             sys_user_role: {
                                 id: 'c64f2b7a8e4f424e8f827bc6c43c2c30'
                                 key: {
-                                    name: 'x_1234_eqloan.loan_admin'
+                                    name: 'x_idfcf_eqloan.loan_admin'
                                 }
                             }
                         }
@@ -308,7 +308,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '81b8c4a0d4c4413bac7bc3f27b05e5a7'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'NULL'
                             language: 'en'
                         }
@@ -320,7 +320,7 @@ declare global {
                             sys_ui_section: {
                                 id: 'd3250e55695c4c8784125ed927f185aa'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     caption: 'Loan'
                                     view: {
                                         id: 'Default view'
@@ -343,7 +343,7 @@ declare global {
                             sys_user_role: {
                                 id: 'a072c4892f8a401aaad33b24ecbe3670'
                                 key: {
-                                    name: 'x_1234_eqloan.loan_user'
+                                    name: 'x_idfcf_eqloan.loan_user'
                                 }
                             }
                         }
@@ -352,7 +352,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '92a0cf88c34b4be8a99517b937b1c44d'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'status'
                         }
                     },
@@ -364,7 +364,7 @@ declare global {
                             sys_user_role: {
                                 id: 'c64f2b7a8e4f424e8f827bc6c43c2c30'
                                 key: {
-                                    name: 'x_1234_eqloan.loan_admin'
+                                    name: 'x_idfcf_eqloan.loan_admin'
                                 }
                             }
                         }
@@ -376,7 +376,7 @@ declare global {
                             sys_ui_section: {
                                 id: 'd3250e55695c4c8784125ed927f185aa'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     caption: 'Loan'
                                     view: {
                                         id: 'Default view'
@@ -398,7 +398,7 @@ declare global {
                             list_id: {
                                 id: '3ac2e3ef4aa3416683c530b023ce9f85'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     view: {
                                         id: 'Default view'
                                         key: {
@@ -421,7 +421,7 @@ declare global {
                             list_id: {
                                 id: '3ac2e3ef4aa3416683c530b023ce9f85'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     view: {
                                         id: 'Default view'
                                         key: {
@@ -441,14 +441,14 @@ declare global {
                         table: 'sys_user_role'
                         id: 'a072c4892f8a401aaad33b24ecbe3670'
                         key: {
-                            name: 'x_1234_eqloan.loan_user'
+                            name: 'x_idfcf_eqloan.loan_user'
                         }
                     },
                     {
                         table: 'sys_dictionary'
                         id: 'a92d68f35ff84986b1dc8c2eb34638df'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'NULL'
                         }
                     },
@@ -456,7 +456,7 @@ declare global {
                         table: 'sys_db_object'
                         id: 'b0be763257d04606a8e177319e5898a9'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                         }
                     },
                     {
@@ -466,7 +466,7 @@ declare global {
                             list_id: {
                                 id: '3ac2e3ef4aa3416683c530b023ce9f85'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     view: {
                                         id: 'Default view'
                                         key: {
@@ -486,7 +486,7 @@ declare global {
                         table: 'sys_ui_form'
                         id: 'bd63abf870954cf39b37532146d4a150'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             view: {
                                 id: 'Default view'
                                 key: {
@@ -503,7 +503,7 @@ declare global {
                             sys_ui_form: {
                                 id: 'bd63abf870954cf39b37532146d4a150'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     view: {
                                         id: 'Default view'
                                         key: {
@@ -516,7 +516,7 @@ declare global {
                             sys_ui_section: {
                                 id: 'd3250e55695c4c8784125ed927f185aa'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     caption: 'Loan'
                                     view: {
                                         id: 'Default view'
@@ -533,7 +533,7 @@ declare global {
                         table: 'sys_user_role'
                         id: 'c64f2b7a8e4f424e8f827bc6c43c2c30'
                         key: {
-                            name: 'x_1234_eqloan.loan_admin'
+                            name: 'x_idfcf_eqloan.loan_admin'
                         }
                     },
                     {
@@ -544,7 +544,7 @@ declare global {
                             sys_user_role: {
                                 id: 'c64f2b7a8e4f424e8f827bc6c43c2c30'
                                 key: {
-                                    name: 'x_1234_eqloan.loan_admin'
+                                    name: 'x_idfcf_eqloan.loan_admin'
                                 }
                             }
                         }
@@ -553,7 +553,7 @@ declare global {
                         table: 'sys_ui_section'
                         id: 'd3250e55695c4c8784125ed927f185aa'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             caption: 'Loan'
                             view: {
                                 id: 'Default view'
@@ -568,7 +568,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'd8b6d5fc5cc54c1ca6f43b64265ca6b7'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'status'
                             language: 'en'
                         }
@@ -577,7 +577,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'e119b5feba244d7aa737799617b46e45'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'item'
                             language: 'en'
                         }
@@ -586,7 +586,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'eb0f5c419bf14d50ac7516569d3ee57d'
                         key: {
-                            name: 'x_1234_eqloan_loan'
+                            name: 'x_idfcf_eqloan_loan'
                             element: 'due_date'
                             language: 'en'
                         }
@@ -598,7 +598,7 @@ declare global {
                             sys_ui_section: {
                                 id: 'd3250e55695c4c8784125ed927f185aa'
                                 key: {
-                                    name: 'x_1234_eqloan_loan'
+                                    name: 'x_idfcf_eqloan_loan'
                                     caption: 'Loan'
                                     view: {
                                         id: 'Default view'

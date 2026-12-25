@@ -2,7 +2,7 @@ import '@servicenow/sdk/global'
 import { Form, List, default_view } from '@servicenow/sdk/core'
 
 Form({
-    table: 'x_1234_eqloan_loan',
+    table: 'x_idfcf_eqloan_loan',
     view: default_view,
     sections: [
         {
@@ -25,7 +25,7 @@ Form({
 })
 
 List({
-    table: 'x_1234_eqloan_loan',
+    table: 'x_idfcf_eqloan_loan',
     view: default_view,
     columns: ['item', 'borrower', 'due_date', 'status'],
 })
